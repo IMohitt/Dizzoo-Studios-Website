@@ -1,1 +1,0 @@
-import{g as n,j as a,h as s}from"./index-BeYyXukC.js";function u({children:t,delay:i=0,className:o=""}){const e=n();return a.jsx(s.div,{className:o,initial:e?!1:{opacity:0,y:24},whileInView:e?{}:{opacity:1,y:0},viewport:{once:!0,amount:.2},transition:{duration:.6,delay:i,ease:[.22,1,.36,1]},children:t})}export{u as R};

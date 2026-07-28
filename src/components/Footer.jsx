@@ -15,7 +15,7 @@ export default function Footer() {
           <p>{siteConfig.description}</p>
           <span><MapPin size={16} /> {siteConfig.location}</span>
         </div>
-        <div><h2>Games</h2>{games.slice(0, 4).map(game => <Link key={game.id} to={`/games/${game.slug}`}>{game.title}</Link>)}</div>
+        <div><h2>Games</h2>{games.slice(0, 4).map(game => <Link key={game.slug} to={`/games/${game.slug}`}>{game.title}</Link>)}</div>
         <div><h2>Company</h2>{navigation.slice(2).map(item => <Link key={item.to} to={item.to}>{item.label}</Link>)}<Link to="/support">Support</Link><Link to="/privacy">Privacy</Link></div>
         <div><h2>Connect</h2>{socials.length ? socials.map(item => <a key={item.label} href={item.url}>{item.label}<ArrowUpRight size={14} /></a>) : <p className="muted">Social links coming soon.</p>}</div>
       </div>
