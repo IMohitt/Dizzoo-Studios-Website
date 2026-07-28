@@ -10,12 +10,16 @@
   overflow: hidden;
   padding: 142px 0 84px;
   background:
-    radial-gradient(circle at 8% 85%, rgba(239, 101, 79, 0.12), transparent 30%),
+    radial-gradient(
+      circle at 8% 85%,
+      rgba(239, 101, 79, 0.12),
+      transparent 30%
+    ),
     var(--cream);
 }
 
 .careers-hero::before {
-  content: '';
+  content: "";
   position: absolute;
   width: 520px;
   height: 520px;
@@ -157,12 +161,14 @@
   border-radius: 30px;
   background: #93c9ba;
   color: var(--navy);
-  font: 800 0.78rem/1 'Space Grotesk', sans-serif;
+  font:
+    800 0.78rem/1 "Space Grotesk",
+    sans-serif;
   letter-spacing: 0.18em;
 }
 
 .careers-hero__screen::before {
-  content: '';
+  content: "";
   position: absolute;
   width: 155px;
   height: 80px;
@@ -364,7 +370,7 @@
 
 .career-role__number {
   color: #9098a7;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -475,7 +481,7 @@
 .career-role__details-body h4 {
   margin: 0 0 16px;
   color: var(--ink);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   font-size: 1rem;
 }
 
@@ -537,7 +543,7 @@
 }
 
 .career-application::before {
-  content: '';
+  content: "";
   position: absolute;
   width: 560px;
   height: 560px;
@@ -640,7 +646,7 @@
   color: var(--coral-dark);
 }
 
-.career-form input:not([type='checkbox']),
+.career-form input:not([type="checkbox"]),
 .career-form select,
 .career-form textarea {
   width: 100%;
@@ -648,13 +654,15 @@
   border-radius: 12px;
   background: white;
   color: var(--ink);
-  font: 500 0.9rem/1.5 Manrope, sans-serif;
+  font:
+    500 0.9rem/1.5 Manrope,
+    sans-serif;
   transition:
     border-color var(--fast),
     box-shadow var(--fast);
 }
 
-.career-form input:not([type='checkbox']),
+.career-form input:not([type="checkbox"]),
 .career-form select {
   min-height: 50px;
   padding: 0 14px;
@@ -666,7 +674,7 @@
   resize: vertical;
 }
 
-.career-form input:not([type='checkbox']):focus,
+.career-form input:not([type="checkbox"]):focus,
 .career-form select:focus,
 .career-form textarea:focus {
   outline: 0;

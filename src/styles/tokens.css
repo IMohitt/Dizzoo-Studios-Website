@@ -9,15 +9,15 @@
   --white: #fff;
   --ink: #172038;
   --muted: #667085;
-  --border: rgba(17, 26, 46, .12);
+  --border: rgba(17, 26, 46, 0.12);
   --container: 1200px;
   --section: clamp(5rem, 9vw, 8.5rem);
   --radius-sm: 12px;
   --radius-md: 22px;
   --radius-lg: 34px;
-  --shadow-sm: 0 12px 32px rgba(24, 29, 48, .08);
-  --shadow-lg: 0 28px 80px rgba(24, 29, 48, .15);
-  --ease: cubic-bezier(.22, 1, .36, 1);
+  --shadow-sm: 0 12px 32px rgba(24, 29, 48, 0.08);
+  --shadow-lg: 0 28px 80px rgba(24, 29, 48, 0.15);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --fast: 180ms;
   --normal: 360ms;
 }
