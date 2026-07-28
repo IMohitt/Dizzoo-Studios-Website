@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Double Blast game icon placeholder</title>
+  <rect width="256" height="256" rx="56" fill="#ee735d"/>
+  <path d="m83 38 16 41 40-21-18 42 42 12-40 18 23 39-43-15-8 44-21-39-37 26 12-44-44-4 37-25-30-33 44 7Z" fill="#f2c64f"/>
+  <path d="m175 72 10 27 27-14-12 28 29 8-27 12 15 27-29-10-5 30-14-27-25 17 8-29-29-3 25-16-20-23 29 5Z" fill="#fff8ec"/>
+  <circle cx="87" cy="122" r="18" fill="#172038"/><circle cx="183" cy="124" r="14" fill="#172038"/>
+</svg>

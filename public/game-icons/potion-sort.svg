@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Potion Sort Puzzle game icon placeholder</title>
+  <rect width="256" height="256" rx="56" fill="#8d5cbd"/>
+  <circle cx="128" cy="122" r="92" fill="#71489d"/>
+  <g stroke="#fff8ec" stroke-width="10" stroke-linejoin="round"><path d="M52 56h43M62 60v101a23 23 0 0 0 23 23 23 23 0 0 0 23-23V60" fill="#ef8a68"/><path d="M106 56h43M116 60v123a23 23 0 0 0 46 0V60" fill="#f0c35a"/><path d="M160 56h43M170 60v83a23 23 0 0 0 46 0V60" fill="#55b8c2"/></g>
+</svg>

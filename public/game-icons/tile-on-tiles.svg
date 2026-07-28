@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">TileOnTiles game icon placeholder</title>
+  <rect width="256" height="256" rx="56" fill="#e0a43d"/>
+  <g transform="rotate(-8 128 128)"><rect x="43" y="59" width="92" height="92" rx="20" fill="#fff8ec"/><rect x="105" y="43" width="108" height="108" rx="22" fill="#70a999"/><rect x="67" y="111" width="116" height="106" rx="23" fill="#172038"/><path d="m125 139 13 26 29 4-21 20 5 29-26-14-26 14 5-29-21-20 29-4Z" fill="#ef654f"/></g>
+</svg>

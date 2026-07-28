@@ -1,0 +1,1 @@
+async function a(n,r){const e=new URLSearchParams;e.set("form-name",n);for(const[t,s]of r.entries())t!=="form-name"&&typeof s=="string"&&e.append(t,s);const o=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:e.toString()});if(!o.ok)throw new Error(`Form submission failed with status ${o.status}`)}export{a as s};

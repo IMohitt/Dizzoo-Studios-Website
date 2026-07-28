@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Paint Physics game icon placeholder</title>
+  <rect width="256" height="256" rx="56" fill="#5d6ed5"/>
+  <path d="M43 161c29-50 47-82 79-72 24 8 19 37 43 39 18 2 31-12 49-40" fill="none" stroke="#ed7c8c" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="55" cy="162" r="20" fill="#fff8ec"/><circle cx="208" cy="88" r="22" fill="#f0c35a"/>
+  <path d="m109 35 16 17-62 58-18 4 4-18Z" fill="#172038"/><path d="m49 96 14 14-18 4Z" fill="#fff8ec"/>
+</svg>

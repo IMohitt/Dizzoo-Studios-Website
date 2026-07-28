@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Dizzoo Studios form definitions</title>
+  </head>
+  <body>
+    <!-- Static definitions allow Netlify to discover forms rendered by React. -->
+    <form name="career-application" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="career-application" />
+      <input name="bot-field" />
+      <input name="fullName" />
+      <input name="email" type="email" />
+      <input name="phone" />
+      <select name="role"><option value="">Role</option></select>
+      <input name="experience" />
+      <input name="portfolioUrl" type="url" />
+      <input name="linkedInUrl" type="url" />
+      <input name="resumeUrl" type="url" />
+      <textarea name="coverMessage"></textarea>
+      <input name="consent" type="checkbox" />
+    </form>
+
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="company" />
+      <select name="enquiryType"><option value="">Enquiry type</option></select>
+      <input name="subject" />
+      <textarea name="message"></textarea>
+      <input name="consent" type="checkbox" />
+    </form>
+
+    <form name="game-support" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="game-support" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <select name="game"><option value="">Game</option></select>
+      <input name="device" />
+      <input name="os" />
+      <input name="gameVersion" />
+      <textarea name="problemDescription"></textarea>
+      <input name="screenshotUrl" type="url" />
+      <input name="consent" type="checkbox" />
+    </form>
+  </body>
+</html>
