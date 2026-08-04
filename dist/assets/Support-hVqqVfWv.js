@@ -1,4 +1,4 @@
-import{e as m,g as v,v as _,r as d,n as j,j as e,h as p,p as w,A as q}from"./index-Ct145_o-.js";import{S as N}from"./Seo-BPudAvma.js";import{s as S}from"./submitNetlifyForm-6z-qFdUa.js";import{L as k}from"./contact-support-Cwmk0EpB.js";import{G as C}from"./gamepad-2-CiVlQnFu.js";import{I as z,S as I}from"./smartphone-CKY2LzLU.js";import{C as P}from"./check-EfjvgdUQ.js";import{C as D}from"./chevron-down-B8hqaA0z.js";/**
+import{e as m,g as v,v as _,r as d,n as j,j as e,h as p,p as w,A as q}from"./index-DcHEFdUK.js";import{S as N}from"./Seo-B1YQ4MjO.js";import{s as S}from"./submitNetlifyForm-6z-qFdUa.js";import{L as k}from"./contact-support-B8Gkb3ep.js";import{G as C}from"./gamepad-2-B1kJd7yR.js";import{I as z,S as I}from"./smartphone-DWeipOi5.js";import{C as P}from"./check-BcIO6hF9.js";import{C as D}from"./chevron-down-DNQmEeFJ.js";/**
  * @license lucide-react v0.468.0 - ISC
  *
  * This source code is licensed under the ISC license.

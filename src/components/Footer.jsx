@@ -1,4 +1,4 @@
-import { ArrowUpRight, MapPin } from 'lucide-react'
+import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { games } from '../data/games'
 import { navigation, siteConfig } from '../data/siteConfig'
@@ -13,7 +13,11 @@ export default function Footer() {
         <div className="footer-brand">
           <Logo light />
           <p>{siteConfig.description}</p>
-          <span><MapPin size={16} /> {siteConfig.location}</span>
+          <div className="footer-contact">
+            <span><MapPin size={16} /> {siteConfig.location}</span>
+            <a href={`mailto:${siteConfig.email}`}><Mail size={16} /> {siteConfig.email}</a>
+            <span><Phone size={16} /> {siteConfig.phone}</span>
+          </div>
         </div>
         <div><h2>Games</h2>{games.slice(0, 4).map(game => <Link key={game.slug} to={`/games/${game.slug}`}>{game.title}</Link>)}</div>
         <div><h2>Company</h2>{navigation.slice(2).map(item => <Link key={item.to} to={item.to}>{item.label}</Link>)}<Link to="/support">Support</Link><Link to="/privacy">Privacy</Link></div>

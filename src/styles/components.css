@@ -344,12 +344,23 @@
   margin: 22px 0;
   color: #aab4c7;
 }
-.footer-brand > span {
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.footer-contact > span,
+.footer-contact > a {
   display: flex;
   align-items: center;
   gap: 7px;
   color: #dde2ec;
   font-size: 0.86rem;
+}
+.footer-contact svg {
+  flex: 0 0 auto;
+  color: var(--coral);
 }
 .footer-bottom {
   padding-top: 25px;
