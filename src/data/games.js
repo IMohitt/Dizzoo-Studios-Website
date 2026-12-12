@@ -49,7 +49,7 @@ export const games = [
     ],
   },
   {
-    id: 4,
+    id: 3,
     slug: 'double-blast',
     title: 'Double Blast',
     tagline: 'Twice the action. One bright idea.',
@@ -183,8 +183,6 @@ export const games = [
       { id: 'layer-clear', label: 'Clear every layer', alt: 'Tile Hub layered puzzle gameplay', scene: 'clear', src: '/screenshots/tileHub_ss/03_tile_ss.webp' },
     ],
   },
-
-[
   {
     id: 8,
     slug: 'arrow-extract',
@@ -240,15 +238,15 @@ export const games = [
     categories: ['Puzzle', 'Physics', 'Casual'],
     platforms: ['Android'],
     status: 'Available',
-    icon: '/game-icons/paintPhysics_icon.webp',
+    icon: '/game-icons/paint-physics.svg',
     googlePlayUrl: 'https://play.google.com/store/apps/details?id=com.SNGoyalConsultantsPrivateLimited.PaintPhysics',
     appStoreUrl: null,
     accent: '#42a8db',
     secondaryAccent: '#f4b64d',
     screenshots: [
-      { id: 'paint-powers', label: 'Paint with unique powers', alt: 'Paint Physics colorful paint tile mechanics', scene: 'paint', src: '/screenshots/paintPhysics_ss/01_paint_ss.webp' },
-      { id: 'physics-puzzle', label: 'Solve physics challenges', alt: 'Paint Physics ball and tile puzzle gameplay', scene: 'physics', src: '/screenshots/paintPhysics_ss/02_paint_ss.webp' },
-      { id: 'paint-worlds', label: 'Explore creative worlds', alt: 'Paint Physics themed puzzle levels', scene: 'worlds', src: '/screenshots/paintPhysics_ss/03_paint_ss.webp' },
+      { id: 'paint-powers', label: 'Paint with unique powers', alt: 'Paint Physics colorful paint tile mechanics', scene: 'paint' },
+      { id: 'physics-puzzle', label: 'Solve physics challenges', alt: 'Paint Physics ball and tile puzzle gameplay', scene: 'physics' },
+      { id: 'paint-worlds', label: 'Explore creative worlds', alt: 'Paint Physics themed puzzle levels', scene: 'worlds' },
     ],
   },
   {
@@ -295,8 +293,6 @@ export const games = [
       { id: 'restaurant-upgrades', label: 'Upgrade and expand', alt: 'Nippon Bites restaurant upgrades and expansion', scene: 'upgrade', src: '/screenshots/nipponBites_ss/03_nippon_ss.webp' },
     ],
   },
-]
-
 ]
 
 export const featuredGames = games.slice(0, 3)
