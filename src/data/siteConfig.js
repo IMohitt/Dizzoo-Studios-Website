@@ -3,7 +3,7 @@ export const siteConfig = {
   domain: 'https://dizzoo.com',
   description: 'An independent mobile game studio crafting colourful, accessible experiences players enjoy returning to.',
   location: 'New Delhi, India',
-  email: 'dizzooofficial444@gmail.com',
+  email: 'support@dizzoo.com',
   phone: '+91 8130461925',
   playStoreDeveloperUrl: null,
   appStoreDeveloperUrl: null,
